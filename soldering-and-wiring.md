@@ -67,7 +67,7 @@
 - A wiring diagram can be seen here (where, when viewed from above, the switches are order 1-9):
 
 <p align=center>
-<img width="3000" height="700" alt="Untitled-1" src="https://github.com/user-attachments/assets/2033e502-31f4-4d0f-9fc2-6fc434b74d25" />
+<img width="3000" height="650" alt="Untitled-1" src="https://github.com/user-attachments/assets/2033e502-31f4-4d0f-9fc2-6fc434b74d25" />
 </p>
 
 > graphic design is my passion B)
