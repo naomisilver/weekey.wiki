@@ -62,7 +62,7 @@
 
 ---
 
-## 3.2 soldering to the Pico/MCU
+## 2.2 soldering to the Pico/MCU
 
 - A wiring diagram can be seen here (where, when viewed from above, the switches are order 1-9):
 
