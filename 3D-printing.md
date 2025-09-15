@@ -34,7 +34,9 @@
 
 ---
 
-## 1.3 Now you should have everything printed and it should all look something like this:
+## 1.3 Completed prints:
+
+- With everything printed, it should all look something like this (depending on which spacer(s) you printed)
 
 <p align=center>
 <img width="500" height="750" alt="image" src="https://github.com/user-attachments/assets/ea03b857-9c73-4ef8-b67b-c8f8183cb9d2" />
