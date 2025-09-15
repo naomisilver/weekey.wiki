@@ -34,7 +34,7 @@
 
 ---
 
-## 1.3 Completed prints:
+## 1.3 Completed prints
 
 - With everything printed, it should all look something like this (depending on which spacer(s) you printed)
 
