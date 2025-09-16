@@ -11,10 +11,10 @@ The following guides walk through the major steps in assembly and configuration,
 
 ### WeeKey 9K
 
-- **1.** [3D printing](https://github.com/naomisilver/weekey/wiki/3D-printing)
-- **2.** [Soldering and wiring](https://github.com/naomisilver/weekey/wiki/soldering-and-wiring)
-- **3.** [Firmware](https://github.com/naomisilver/weekey/wiki/firmware)
-- **4.** [Software and Config](https://github.com/naomisilver/weekey/wiki/software-and-config)
+- **1.** [3D printing](https://github.com/naomisilver/weekey/wiki/1.-3D-printing)
+- **2.** [Soldering and wiring](https://github.com/naomisilver/weekey/wiki/2.-soldering-and-wiring)
+- **3.** [Firmware](https://github.com/naomisilver/weekey/wiki/3.-firmware)
+- **4.** [Software and Config](https://github.com/naomisilver/weekey/wiki/4.-software-and-config)
 
 ---
 
